@@ -1,4 +1,4 @@
--- Data simulasi dari Excel. Jalankan sekali saja.
+-- Data simulasi dari Excel. Aman dijalankan ulang; baris yang ID-nya sudah ada tidak diubah.
 begin;
 insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subproduk,rkap25,rkap26,opty,bulan,tipe,nilai) values
 ('76301e55-da88-4f8a-9cc3-12024fb7c295','Citra Kirana','Bank Adikara Maritim','Direct SEA','Non BUMN','Manufacturing, Energi & Retail','Smartcard','Solution','e-KTP','Yes','Yes','New Business','2025-01-31','Target',187.0),
@@ -500,7 +500,8 @@ insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subp
 ('6995b2b4-0212-45f2-affb-110548ee61cb','Bagus Wicaksono','PT Nusantara Pangan Nusantara','Direct SEA','Non BUMN','Enterprise - FSI','Smartcard','Solution','Kartu ASN','Yes','Yes','Upside','2025-06-30','Target',185.8),
 ('6afc6bf9-bf20-4496-9296-553e88bb91b6','Bagus Wicaksono','PT Nusantara Pangan Nusantara','Direct SEA','Non BUMN','Enterprise - FSI','Smartcard','Solution','Kartu ASN','Yes','Yes','Upside','2025-06-30','Aktual',190.5),
 ('4449426d-ad2e-40d5-887d-a2b1c27b750d','Bagus Wicaksono','PT Sembada Cemerlang Nusantara','','Danantara','Manufacturing, Energi & Retail','Smartcard','Solution','e-KTP','Yes','Yes','Existing Kontrak','2025-06-30','Target',1093.3),
-('e14bf916-4446-49aa-96d4-e56cee11b460','Bagus Wicaksono','PT Sembada Cemerlang Nusantara','Direct SEA','Danantara','Manufacturing, Energi & Retail','Smartcard','Solution','e-KTP','Yes','Yes','Existing Kontrak','2025-06-30','Aktual',899.2);
+('e14bf916-4446-49aa-96d4-e56cee11b460','Bagus Wicaksono','PT Sembada Cemerlang Nusantara','Direct SEA','Danantara','Manufacturing, Energi & Retail','Smartcard','Solution','e-KTP','Yes','Yes','Existing Kontrak','2025-06-30','Aktual',899.2)
+on conflict (id) do nothing;
 insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subproduk,rkap25,rkap26,opty,bulan,tipe,nilai) values
 ('9c1145fc-6a5a-417f-8053-af04eaf12151','Bagus Wicaksono','PT Sembada Energi Nusantara','Direct SEA','Danantara','Enterprise - FSI','Smartcard','Solution','Kartu ASN','No','New','Upside','2025-06-30','Target',4061.5),
 ('9453d6c9-15f3-42ab-9be3-709468a5959f','Farah Salsabila','PT Sembada Global Nusantara','Indirect Partner','Government','Government-Non SPBE','Digital Product','Peruri Sign','QR Code Security','No','Yes','Upside','2025-06-30','Target',976.8),
@@ -1001,7 +1002,8 @@ insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subp
 ('4799d150-530d-4f81-8055-396e5ed26e93','Armita Kendari','PT Pratama Digital Nusantara','Direct SEA','Government','Government-SPBE','Smartcard','Solution','Kartu Jaminan Kesehatan','Yes','New','New Business','2026-01-31','Target',1513.3),
 ('f0396e83-ea1f-4459-8669-34c8f2a95b65','Armita Kendari','PT Pratama Digital Nusantara','Direct SEA','Government','Government-SPBE','Smartcard','Solution','Kartu Jaminan Kesehatan','Yes','New','New Business','2026-01-31','Aktual',956.2),
 ('5ea69d69-6bf0-4511-9c96-4b8600221722','Dimas Prasetyo','PT Pratama Persada Nusantara','Direct SEA','BUMD','Corporate & BFSI','Digital Product','Peruri Trust','EKYC/Peruri ID','Yes','Yes','Upside','2026-01-31','Target',237.3),
-('38a2a157-0cfe-4487-9d75-023b255e057a','Dimas Prasetyo','PT Pratama Persada Nusantara','Direct SEA','BUMD','Corporate & BFSI','Digital Product','Peruri Trust','Digital Signature','Yes','Yes','Upside','2026-01-31','Target',490.9);
+('38a2a157-0cfe-4487-9d75-023b255e057a','Dimas Prasetyo','PT Pratama Persada Nusantara','Direct SEA','BUMD','Corporate & BFSI','Digital Product','Peruri Trust','Digital Signature','Yes','Yes','Upside','2026-01-31','Target',490.9)
+on conflict (id) do nothing;
 insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subproduk,rkap25,rkap26,opty,bulan,tipe,nilai) values
 ('0d478ae5-574d-478f-8d95-bc2ac07d8356','Dimas Prasetyo','PT Pratama Persada Nusantara','Direct SEA','BUMD','Corporate & BFSI','Digital Product','Peruri Trust','Digital Signature','Yes','Yes','Upside','2026-01-31','Aktual',309.5),
 ('0cb1adb7-6961-4f7b-85ed-b1172d5639e9','Citra Kirana','PT Samudra Konsultan Nusantara','Channel Partner','Danantara','Corporate & BFSI','Digital Product','Peruri Trust','EKYC/Peruri ID','Yes','New','Existing Kontrak','2026-01-31','Target',1574.1),
@@ -1502,7 +1504,8 @@ insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subp
 ('b7deffae-bc1b-4062-8043-1aaa2292eb11','Armita Kendari','Perumda Sembada Telekomunikasi','Direct SEA','Government','Government-Non SPBE','Smartcard','Solution','Debit GPN BRI','Yes','Yes','Existing Kontrak','2026-06-30','Aktual',1466.4),
 ('7870f2dc-c695-4271-b82c-42d155fcf65a','Intan Permatasari','Bank Adikara Cemerlang','Direct SEA','BUMD','Corporate & BFSI','Smartcard','Solution','Kartu BNI Tapcash','Yes','Yes','Upside','2026-07-31','Target',395.8),
 ('3c73277d-f49f-4aff-b097-32dc95636c53','Intan Permatasari','Bank Adikara Cemerlang','Direct SEA','BUMD','Corporate & BFSI','Smartcard','Solution','Kartu BNI Tapcash','Yes','Yes','Upside','2026-07-31','Aktual',343.9),
-('7e3577ce-f426-46ae-bf70-f3201d5c7b92','Citra Kirana','Bank Adikara Maritim','Direct SEA','Non BUMN','Manufacturing, Energi & Retail','Digital Product','Peruri Trust','Digital Signature','Yes','Yes','Existing Kontrak','2026-07-31','Target',274.0);
+('7e3577ce-f426-46ae-bf70-f3201d5c7b92','Citra Kirana','Bank Adikara Maritim','Direct SEA','Non BUMN','Manufacturing, Energi & Retail','Digital Product','Peruri Trust','Digital Signature','Yes','Yes','Existing Kontrak','2026-07-31','Target',274.0)
+on conflict (id) do nothing;
 insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subproduk,rkap25,rkap26,opty,bulan,tipe,nilai) values
 ('e47465e7-4c94-43f6-a5cb-e4362eafdfc7','Citra Kirana','Bank Adikara Maritim','Direct SEA','Non BUMN','Manufacturing, Energi & Retail','Digital Product','Peruri Trust','Digital Signature','Yes','Yes','Existing Kontrak','2026-07-31','Aktual',349.9),
 ('f8e104ef-753f-4734-934d-48770e1a9040','Nadia Putri','Bank Cakrawala Maritim','Direct SEA','Non BUMN','Corporate & BFSI','Smartcard','Solution','Kartu Tol Elektronik','Yes','Yes','Upside','2026-07-31','Target',142.6),
@@ -2003,7 +2006,8 @@ insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subp
 ('429b4752-ba37-4de8-a115-85359708387e','Reza Firmansyah','PT Arunika Nirwana Nusantara','Direct SEA','Danantara','Enterprise - FSI','Digital Product','Peruri Trust','EKYC/Peruri ID','Yes','No','Upside','2026-10-31','Target',492.0),
 ('99745824-d960-4775-8bae-71dc2b421f54','Reza Firmansyah','PT Arunika Nirwana Nusantara','Direct SEA','Danantara','Enterprise - FSI','Digital Product','Peruri Trust','EKYC/Peruri ID','Yes','No','Upside','2026-10-31','Aktual',385.3),
 ('3318d312-b200-4f69-9152-0c0730333cb4','Citra Kirana','PT Arunika Perkasa Nusantara','Direct SEA','Danantara','Enterprise - FSI','Digital Product','Peruri Sign','Perisai','Yes','Yes','Upside','2026-10-31','Target',341.4),
-('ec2b2488-f8ac-4570-8ec0-512b009e76fa','Citra Kirana','PT Arunika Perkasa Nusantara','Direct SEA','Danantara','Enterprise - FSI','Digital Product','Peruri Sign','Perisai','Yes','Yes','Upside','2026-10-31','Aktual',516.9);
+('ec2b2488-f8ac-4570-8ec0-512b009e76fa','Citra Kirana','PT Arunika Perkasa Nusantara','Direct SEA','Danantara','Enterprise - FSI','Digital Product','Peruri Sign','Perisai','Yes','Yes','Upside','2026-10-31','Aktual',516.9)
+on conflict (id) do nothing;
 insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subproduk,rkap25,rkap26,opty,bulan,tipe,nilai) values
 ('1416ade6-a334-40ca-ad95-cc4fb9d9b820','Rizky Ramadhan','PT Arunika Properti Nusantara','Direct SEA','Danantara','Corporate & BFSI','Smartcard','Solution','Debit GPN BPD','Yes','Yes','Existing Kontrak','2026-10-31','Target',1324.7),
 ('191d56f1-6b56-40b6-bc07-ac9898b6ca4b','Rizky Ramadhan','PT Arunika Properti Nusantara','Direct SEA','Danantara','Corporate & BFSI','Smartcard','Solution','Debit GPN BPD','Yes','Yes','Existing Kontrak','2026-10-31','Aktual',1346.6),
@@ -2504,7 +2508,8 @@ insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subp
 ('8640c882-9331-432e-94e6-3e9673838b42','Rahmat Sanjaya','PT Sembada Logistik Nusantara','Direct SEA','Danantara','Enterprise - FSI','Digital Product','Peruri Sign','Perisai','Yes','Yes','Existing Kontrak','2026-12-31','Target',5447.6),
 ('7d1e03ca-e73e-4ea6-bb40-a476b4b2b247','Reza Firmansyah','PT Sembada Mandiri Nusantara','Direct SEA','Government','Government-SPBE','Digital Product','Peruri Sign','e-Meterai','Yes','No','New Business','2026-12-31','Target',958.0),
 ('2caa3b32-75d0-43b2-9480-ed9f521c2413','Reza Firmansyah','PT Sembada Mandiri Nusantara','Direct SEA','Government','Government-SPBE','Digital Product','Peruri Sign','e-Meterai','Yes','No','New Business','2026-12-31','Forecast',741.7),
-('affe26b9-5584-40ef-84b7-bc4cc44d0b24','Yoga Anggara','PT Sembada Maritim Nusantara','Direct SEA','Danantara','Manufacturing, Energi & Retail','Digital Product','Peruri Trust','Digital Signature','No','New','Existing Kontrak','2026-12-31','Target',444.4);
+('affe26b9-5584-40ef-84b7-bc4cc44d0b24','Yoga Anggara','PT Sembada Maritim Nusantara','Direct SEA','Danantara','Manufacturing, Energi & Retail','Digital Product','Peruri Trust','Digital Signature','No','New','Existing Kontrak','2026-12-31','Target',444.4)
+on conflict (id) do nothing;
 insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subproduk,rkap25,rkap26,opty,bulan,tipe,nilai) values
 ('aba914aa-b834-414b-b1e9-63dcee1f408e','Yoga Anggara','PT Sembada Maritim Nusantara','Direct SEA','Danantara','Manufacturing, Energi & Retail','Smartcard','Solution','Kartu Jaminan Kesehatan','No','New','New Business','2026-12-31','Target',407.3),
 ('08343764-6bc1-4733-b583-c0dd34a38a39','Yoga Anggara','PT Sembada Maritim Nusantara','Direct SEA','Danantara','Manufacturing, Energi & Retail','Smartcard','Solution','Kartu Jaminan Kesehatan','No','New','New Business','2026-12-31','Forecast',447.7),
@@ -2524,5 +2529,6 @@ insert into public.am_rows (id,am,klien,approach,bumn,segmen,revenue,produk,subp
 ('30acb349-a099-4ed5-99d8-a785aaf11d76','Reza Firmansyah','Perumda Sembada Integrasi','Direct SEA','Danantara','Corporate & BFSI','Smartcard','Solution','Kartu BNI Tapcash','Yes','Yes','New Business','2026-12-31','Forecast',2295.5),
 ('884061e5-65bc-4416-9bb2-4b270deb6fbb','Reza Firmansyah','Perumda Sembada Integrasi','Direct SEA','Danantara','Corporate & BFSI','Smartcard','Solution','Debit GPN BRI','Yes','Yes','New Business','2026-12-31','Forecast',652.5),
 ('ece84371-a193-4a56-b884-2ba6f717d80c','Armita Kendari','Perumda Sembada Telekomunikasi','Direct SEA','Government','Government-Non SPBE','Smartcard','Solution','Debit GPN BPD','Yes','Yes','New Business','2026-12-31','Target',810.0),
-('a5f89d45-0786-44bf-a69b-ab45425c09c9','Armita Kendari','Perumda Sembada Telekomunikasi','Direct SEA','Government','Government-Non SPBE','Smartcard','Solution','Debit GPN BPD','Yes','Yes','New Business','2026-12-31','Forecast',827.1);
+('a5f89d45-0786-44bf-a69b-ab45425c09c9','Armita Kendari','Perumda Sembada Telekomunikasi','Direct SEA','Government','Government-Non SPBE','Smartcard','Solution','Debit GPN BPD','Yes','Yes','New Business','2026-12-31','Forecast',827.1)
+on conflict (id) do nothing;
 commit;

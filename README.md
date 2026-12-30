@@ -73,7 +73,7 @@ Pastikan `SHEET_NAME=Main`, bukan `Raw`, `_audit`, atau tab lain. Jangan commit 
 
 ### Menghubungkan Supabase
 
-Isi `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, dan `SESSION_SECRET` di `.env`. Jalankan `supabase/1_schema.sql` melalui SQL Editor Supabase untuk menyiapkan skema. Jalankan `supabase/2_data.sql` hanya bila ingin memuat data simulasi; skrip tersebut ditujukan untuk dijalankan satu kali.
+Isi `SUPABASE_URL`, `SUPABASE_SECRET_KEY`, dan `SESSION_SECRET` di `.env`. Jalankan `supabase/1_schema.sql` melalui SQL Editor Supabase untuk menyiapkan skema. Jalankan `supabase/2_data.sql` hanya bila ingin memuat data simulasi; skrip seed aman dijalankan ulang dan tidak menimpa baris yang ID-nya sudah ada.
 
 Untuk panduan deployment ke Vercel, lihat [DEPLOY.md](DEPLOY.md).
 
