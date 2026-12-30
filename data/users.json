@@ -1,0 +1,132 @@
+[
+  {
+    "id": "dh-01",
+    "email": "depthead@peruri.co.id",
+    "username": "depthead",
+    "password": "peruri2026",
+    "name": "Kepala Departemen AM",
+    "role": "dept_head",
+    "title": "Dept Head — Account Management",
+    "amName": null
+  },
+  {
+    "id": "am-01",
+    "email": "citra.kirana@peruri.co.id",
+    "username": "citra",
+    "password": "peruri2026",
+    "name": "Citra Kirana",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Citra Kirana"
+  },
+  {
+    "id": "am-02",
+    "email": "intan.permatasari@peruri.co.id",
+    "username": "intan",
+    "password": "peruri2026",
+    "name": "Intan Permatasari",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Intan Permatasari"
+  },
+  {
+    "id": "am-03",
+    "email": "reza.firmansyah@peruri.co.id",
+    "username": "reza",
+    "password": "peruri2026",
+    "name": "Reza Firmansyah",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Reza Firmansyah"
+  },
+  {
+    "id": "am-04",
+    "email": "yuni.rahma@peruri.co.id",
+    "username": "yuni",
+    "password": "peruri2026",
+    "name": "Yuni Rahma",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Yuni Rahma"
+  },
+  {
+    "id": "am-05",
+    "email": "yoga.anggara@peruri.co.id",
+    "username": "yoga",
+    "password": "peruri2026",
+    "name": "Yoga Anggara",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Yoga Anggara"
+  },
+  {
+    "id": "am-06",
+    "email": "bagus.wicaksono@peruri.co.id",
+    "username": "bagus",
+    "password": "peruri2026",
+    "name": "Bagus Wicaksono",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Bagus Wicaksono"
+  },
+  {
+    "id": "am-07",
+    "email": "farah.salsabila@peruri.co.id",
+    "username": "farah",
+    "password": "peruri2026",
+    "name": "Farah Salsabila",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Farah Salsabila"
+  },
+  {
+    "id": "am-08",
+    "email": "dimas.prasetyo@peruri.co.id",
+    "username": "dimas",
+    "password": "peruri2026",
+    "name": "Dimas Prasetyo",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Dimas Prasetyo"
+  },
+  {
+    "id": "am-09",
+    "email": "nadia.putri@peruri.co.id",
+    "username": "nadia",
+    "password": "peruri2026",
+    "name": "Nadia Putri",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Nadia Putri"
+  },
+  {
+    "id": "am-10",
+    "email": "rahmat.sanjaya@peruri.co.id",
+    "username": "rahmat",
+    "password": "peruri2026",
+    "name": "Rahmat Sanjaya",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Rahmat Sanjaya"
+  },
+  {
+    "id": "am-11",
+    "email": "armita.kendari@peruri.co.id",
+    "username": "armita",
+    "password": "peruri2026",
+    "name": "Armita Kendari",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Armita Kendari"
+  },
+  {
+    "id": "am-12",
+    "email": "rizky.ramadhan@peruri.co.id",
+    "username": "rizky",
+    "password": "peruri2026",
+    "name": "Rizky Ramadhan",
+    "role": "am",
+    "title": "Account Manager",
+    "amName": "Rizky Ramadhan"
+  }
+]

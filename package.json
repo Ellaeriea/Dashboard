@@ -1,0 +1,20 @@
+{
+  "name": "am-dashboard",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Form input + dashboard data AM, tersinkron otomatis dengan Google Sheets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "compression": "^1.8.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "googleapis": "^191.0.0"
+  }
+}

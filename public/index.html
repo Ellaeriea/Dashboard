@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161E67">
+<title>AM Dashboard — PERURI Business Performance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="icon" href="logo-peruri.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="mode-landing">
+
+<!-- =================================================================
+     1. LANDING SCREEN
+================================================================== -->
+<section id="viewLanding" class="land-wrap" aria-label="Halaman Pembuka AM Dashboard">
+  <header class="land-nav">
+    <div class="land-nav-in">
+      <a href="#top" class="peruri-brand" aria-label="PERURI AM Dashboard">
+        <span class="peruri-mark" aria-hidden="true">
+          <img class="logo-img" src="logo-peruri.png" alt="PERURI" width="488" height="175">
+        </span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-sub">AM Dashboard</span>
+      </a>
+      <div class="land-nav-act">
+        <a href="#fitur" class="btn ghost sm">Fitur Utama</a>
+        <button id="goLoginTop" class="btn primary" type="button">Masuk ke Dashboard</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="land-main" id="top">
+    <div class="land-hero">
+      <div class="land-hero-copy">
+                <h1>Pantau Kinerja Account Manager dalam Satu Tempat</h1>
+        <p class="land-lead">
+          Platform terpadu untuk mengelola realisasi target, proyeksi forecast, kualitas pipeline RKAP, dan komposisi nilai bisnis Account Manager secara akurat dan real-time.
+        </p>
+        <div class="land-cta">
+          <button id="goLoginHero" class="btn primary lg" type="button">
+            Masuk ke Login
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <a href="#fitur" class="btn ghost lg">Pelajari Alur Kerja</a>
+        </div>
+        <div class="land-meta">
+          <span><b>12</b> Account Manager aktif</span>
+          <span><b>2 Peran</b> AM &amp; Dept Head</span>
+          <span><b>Database</b> Supabase</span>
+        </div>
+      </div>
+
+      <div class="land-preview" aria-hidden="true">
+        <div class="lp-card">
+          <div class="lp-head">
+            <span class="lp-dot"></span>
+            <span>Ringkasan Kinerja &amp; Drill-Down</span>
+            <span class="lp-pill">RKAP 2026</span>
+          </div>
+          <div class="lp-kpis">
+            <div class="lp-kpi">
+              <small>Target Periode</small>
+              <strong>Termonitor</strong>
+              <span>Per AM &amp; Segmen</span>
+            </div>
+            <div class="lp-kpi accent">
+              <small>Realisasi &amp; Forecast</small>
+              <strong>Real-time</strong>
+              <span>Batas bulan aktual</span>
+            </div>
+          </div>
+          <div class="lp-bars">
+            <div class="lp-bar-row"><span>Digital Security</span><i style="width:86%"></i></div>
+            <div class="lp-bar-row"><span>GovTech &amp; BUMN</span><i style="width:72%"></i></div>
+            <div class="lp-bar-row"><span>Enterprise &amp; Bank</span><i style="width:92%"></i></div>
+          </div>
+          <div class="lp-foot">
+            <span>Akses Dept Head: Pantau seluruh AM &amp; filter per AM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="fitur" class="land-features">
+      <div class="lf-head">
+        <h2>Dirancang untuk Kebutuhan Operasional &amp; Pimpinan</h2>
+        <p class="muted">Menggabungkan ketepatan input data operasional dengan analitik nilai bisnis untuk pengambilan keputusan.</p>
+      </div>
+      <div class="lf-grid">
+        <article class="lf-card">
+          <div class="lf-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h8V3H3zM13 21h8V11h-8zM3 21h8v-6H3zM13 3v6h8V3z"/></svg>
+          </div>
+          <h3>Dashboard &amp; Heatmap Pencapaian</h3>
+          <p>Pantau tren bulanan, selisih target, heatmap pencapaian per kelompok, serta daftar kelompok unggulan dan perlu perhatian.</p>
+        </article>
+        <article class="lf-card">
+          <div class="lf-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          </div>
+          <h3>Analitik Nilai Bisnis &amp; RKAP</h3>
+          <p>Kurva kumulatif, diverging bar per AM, komposisi produk, bullet chart segmen, treemap, peta prioritas, dan konsentrasi customer.</p>
+        </article>
+        <article class="lf-card">
+          <div class="lf-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Kontrol Akses Multi-Role</h3>
+          <p>Role <b>Account Manager</b> fokus mengelola portofolio sendiri, sementara <b>Dept Head</b> memantau seluruh AM dengan drill-down instan.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</section>
+
+<!-- =================================================================
+     2. LOGIN SCREEN
+================================================================== -->
+<section id="viewLogin" class="login-wrap hide" aria-label="Halaman Login AM Dashboard">
+  <div class="login-brand-pane">
+    <div class="login-brand-top">
+      <div class="peruri-mark light" aria-hidden="true">
+        <img class="logo-img" src="logo-peruri-putih.png" alt="PERURI" width="480" height="164">
+      </div>
+    </div>
+    <div class="login-brand-body">
+      <h2>AM Business Performance Dashboard</h2>
+      <p>Masuk sesuai peran Anda untuk mengakses data kinerja, target RKAP, proyeksi forecast, dan laporan nilai bisnis.</p>
+      <ul class="login-bullets">
+        <li><b>Account Manager (AM):</b> Input &amp; kelola data customer, produk, serta pantau pencapaian pribadi.</li>
+        <li><b>Dept Head:</b> Pantau kinerja seluruh AM, bandingkan pencapaian, dan lakukan drill-down per AM.</li>
+        <li><b>Audit Trail:</b> Setiap perubahan tercatat otomatis beserta identitas pengguna.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="login-form-pane">
+    <form id="loginForm" class="login-card" novalidate>
+      <div class="login-card-head">
+                <h1>Masuk ke AM Dashboard</h1>
+        <p class="muted">Gunakan email atau username akun Anda.</p>
+      </div>
+
+      <div id="loginErr" class="alert-err hide" role="alert"></div>
+
+      <label class="fld">
+        <span>Email atau Username</span>
+        <input id="loginId" type="text" autocomplete="username" placeholder="contoh: user@peruri.co.id" required>
+      </label>
+
+      <label class="fld">
+        <span>Password</span>
+        <div class="pw-wrap">
+          <input id="loginPw" type="password" autocomplete="current-password" placeholder="Masukkan password" required>
+          <button id="loginPwToggle" type="button" class="pw-eye" aria-label="Lihat password" aria-controls="loginPw">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+      </label>
+
+      <div class="login-actions">
+        <button id="loginSubmit" type="submit" class="btn primary lg">Masuk</button>
+        <button id="backLandingBtn" type="button" class="btn ghost lg">Kembali ke Beranda</button>
+      </div>
+
+      <div class="demo-box">
+        <div class="demo-head">
+          <span>Akses Cepat Akun Demo</span>
+          <small class="muted">Password default: <code></code></small>
+        </div>
+        <div id="demoList" class="demo-chips"></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- =================================================================
+     3. APPLICATION SHELL (Sidebar Navigation + Topbar + Main)
+================================================================== -->
+<div id="viewApp" class="k-app hide">
+  <!-- Left Sidebar -->
+  <aside class="k-side" id="kside" aria-label="Navigasi Utama">
+    <div class="k-brand">
+      <img class="logo-img" src="logo-peruri-putih.png" alt="PERURI" width="480" height="164">
+      <span class="k-brand-tag">AM Dashboard</span>
+    </div>
+
+    <div class="k-sec">Menu Utama</div>
+    <button class="k-nv on" data-tab="dash" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h8V3H3zM13 21h8V11h-8zM3 21h8v-6H3zM13 3v6h8V3z"/></svg>
+      <span>Ringkasan &amp; KPI</span>
+    </button>
+    <button class="k-nv" data-tab="biz" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+      <span>Nilai Bisnis &amp; Pipeline</span>
+    </button>
+    <button class="k-nv" data-tab="customers" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.5A4.5 4.5 0 0 1 7 14h4a4.5 4.5 0 0 1 4.5 4.5V20M17 5.5a3.5 3.5 0 0 1 0 6.8M18 14.5a4 4 0 0 1 3.5 4V20"/></svg>
+      <span>Customer Intelligence</span>
+    </button>
+    <button class="k-nv" data-tab="data" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+      <span>Data Kinerja AM</span>
+      <b id="navDataBadge" hidden>0</b>
+    </button>
+    <button id="navTeamBtn" class="k-nv hide" data-tab="team" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <span>Monitoring Tim AM</span>
+    </button>
+
+    <button id="navEtlBtn" class="k-nv" data-tab="etl" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v5H4zM4 15h16v5H4zM12 9v6M9 12l3 3 3-3"/></svg>
+      <span>Data Management &amp; ETL</span>
+    </button>
+    <div class="k-sec">Administrasi</div>
+    <button id="navUsersBtn" class="k-nv hide" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>
+      <span>Kelola Pengguna</span>
+    </button>
+    <button class="k-nv" data-tab="audit" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v5l3 2M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>
+      <span>Riwayat Audit</span>
+    </button>
+
+    <div class="k-side-foot">
+      <div class="k-role-box">
+        <small id="sideRoleTag">Peran Aktif</small>
+        <strong id="sideRoleName">—</strong>
+        <span id="sideRoleDesc" class="k-role-desc">—</span>
+      </div>
+      <div id="sheetName" class="k-source-tag">Menghubungkan sumber data…</div>
+    </div>
+  </aside>
+  <div id="navScrim" class="k-scrim"></div>
+
+  <!-- Topbar -->
+  <header class="k-top">
+    <button id="navToggle" class="k-ico k-menu" type="button" aria-label="Buka menu" aria-controls="kside" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+
+    <div class="k-search">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Cari customer, nama AM, produk, bulan… (tekan / )" autocomplete="off" aria-label="Cari data">
+      <button id="qClear" class="x hide" type="button" aria-label="Hapus pencarian">×</button>
+    </div>
+
+    <div id="dhAmWrap" class="dh-am-wrap hide" title="Filter cepat seluruh dashboard &amp; data per AM">
+      <label for="dhAmSelect">Pantau AM:</label>
+      <select id="dhAmSelect"></select>
+    </div>
+
+    <div class="top-actions">
+      <div id="sync" class="pill" data-state="idle" role="status" aria-live="polite">
+        <span class="dot" aria-hidden="true"></span><span id="syncTxt">Memuat…</span>
+        <button id="syncRetry" class="link hide" type="button">Coba lagi</button>
+      </div>
+      <button id="reload" class="btn ghost sm" type="button" title="Muat ulang data">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+        <span class="lbl">Muat ulang</span>
+      </button>
+      <button id="userBtn" class="k-acc" type="button" title="Informasi akun aktif">
+        <span id="userAv" class="k-av">AM</span>
+        <span class="k-who">
+          <b id="userTxt">Pengguna</b>
+          <small id="userRoleTxt">Role</small>
+        </span>
+      </button>
+      <button id="logoutBtn" class="k-ico" type="button" title="Keluar" aria-label="Keluar">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="k-main" id="mainArea">
+    <!-- Page Header -->
+    <div class="page-head">
+      <div>
+        <h1 id="pageTitle">Ringkasan &amp; KPI</h1>
+        <p id="pageSub" class="muted">Pantau realisasi target dan tren kinerja Account Manager.</p>
+      </div>
+      <div class="page-head-act">
+        <button id="addBtn" class="btn primary" type="button">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          Tambah Data
+        </button>
+        <div class="menu-wrap">
+          <button id="exportBtn" class="btn ghost" type="button" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>
+            Ekspor
+          </button>
+          <div id="exportMenu" class="menu hide" role="menu">
+            <button role="menuitem" data-exp="filtered" type="button">Unduh CSV (sesuai filter)</button>
+            <button role="menuitem" data-exp="all" type="button">Unduh CSV (semua data)</button>
+            <button role="menuitem" data-exp="copy" type="button">Salin hasil filter ke clipboard</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scope Banner (AM vs Dept Head) -->
+    <div id="scopeBanner" class="scope-banner hide"></div>
+
+    <!-- Global Error Banner -->
+    <div id="globalErr" class="err-card hide" role="alert">
+      <div>
+        <strong>Gagal memuat data</strong>
+        <p id="globalErrMsg" class="muted"></p>
+      </div>
+      <button id="globalErrRetry" class="btn primary sm" type="button">Coba Lagi</button>
+    </div>
+
+    <!-- Toolbar: Filter Dropdowns -->
+    <section class="card toolbar" id="toolbar" aria-label="Filter data">
+      <div class="filters" id="filters"></div>
+      <div class="tb-row tb-foot">
+        <label class="chk"><input type="checkbox" id="incomplete"> <span>Hanya data tidak lengkap <b id="incCount" class="badge warn hide"></b></span></label>
+        <button id="moreBtn" class="link" type="button" aria-expanded="false">Filter lainnya ▾</button>
+        <span class="grow"></span>
+        <button id="resetBtn" class="btn ghost sm" type="button" disabled>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          Reset Filter <span id="resetCount" class="badge hide"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Period Bar (for Dashboard & Nilai Bisnis) -->
+    <div id="periodBar" class="hide">
+      <div class="card dctl">
+        <label><span>Tahun</span><select id="dYear"></select></label>
+        <label><span>Periode</span><select id="dPeriod">
+          <option value="all">Setahun penuh</option><option value="ytd">YTD (s.d. cutoff)</option>
+          <option value="1">Kuartal 1 (Jan–Mar)</option><option value="2">Kuartal 2 (Apr–Jun)</option>
+          <option value="3">Kuartal 3 (Jul–Sep)</option><option value="4">Kuartal 4 (Okt–Des)</option></select></label>
+        <label><span>Mode cutoff</span><select id="dCutMode"><option value="dynamic">Dinamis — bulan aktual terakhir</option><option value="manual">Manual — pilih cutoff historis</option></select></label>
+        <label><span>Cutoff analisis</span><select id="dCut"></select></label>
+        <label><span>Hitung % dari</span><select id="dBasis"><option value="real">Nilai tercatat (s.d. cutoff)</option><option value="full">Seluruh periode (+ forecast)</option></select></label>
+        <p id="dHint" class="muted"></p>
+        <p class="muted cutoff-note">Mode dinamis hanya akurat jika Tipe pada sumber memisahkan Aktual dan Forecast. Jika sumber masih memakai label gabungan, aplikasi menggunakan cutoff manual dan tidak mengklaim status aktual.</p>
+      </div>
+    </div>
+
+    <!-- ================= Tab Dashboard ================= -->
+    <section id="paneDash" class="hide">
+      <div class="card note dash-note"><div id="dashNote"></div><p class="muted value-definition-note">Nilai (Rp Juta) dipertahankan sebagai nilai tercatat dari sumber. Makna bisnis/akuntansinya belum dikonfirmasi; angka dan rasio di sini bukan klaim pendapatan terealisasi.</p><label class="inl-ctl">Kelompokkan <select id="dashDim"></select></label></div>
+      <div class="kpis" id="kpis"></div>
+
+      <div class="card">
+        <div class="dash-head"><div><h2>Perlu perhatian &amp; unggulan</h2><p class="muted sub" id="attnSub"></p></div></div>
+        <div class="attn" id="attn"></div>
+      </div>
+
+      <div class="card">
+        <div class="dash-head">
+          <div><h2>Tren bulanan</h2><p class="muted sub">Klik sebuah bulan untuk memfilter seluruh data ke bulan itu.</p></div>
+          <div class="seg" id="tmode" role="group" aria-label="Mode grafik"><button type="button" data-m="abs">Target vs Aktual</button><button type="button" data-m="gap">Selisih</button></div>
+        </div>
+        <div class="legend" id="tlegend"></div>
+        <div id="trend" class="trend"></div>
+      </div>
+
+      <div class="card">
+        <div class="dash-head"><div><h2>Heatmap pencapaian</h2><p class="muted sub" id="hmSub"></p></div></div>
+        <div class="legend hm-leg"><span><i class="h1"></i>&lt; 90%</span><span><i class="h2"></i>90–95%</span><span><i class="h3"></i>95–100%</span><span><i class="h4"></i>100–105%</span><span><i class="h5"></i>≥ 105%</span><span class="muted">Sel pudar = bulan forecast. Klik sel untuk memfilter.</span></div>
+        <div class="hm-wrap" id="hm"></div>
+      </div>
+
+      <div class="card">
+        <div class="dash-head">
+          <div><h2>Per kelompok</h2><p class="muted sub" id="grpSub"></p></div>
+          <div class="dash-ctl">
+            <label>Urutkan <select id="dashSort"><option value="size">Nilai terbesar</option><option value="low">Pencapaian terendah</option><option value="high">Pencapaian tertinggi</option><option value="gap">Selisih terburuk</option></select></label>
+            <label>Tampilkan <select id="dashTop"><option value="10">10 teratas</option><option value="15" selected>15 teratas</option><option value="30">30 teratas</option><option value="9999">Semua</option></select></label>
+          </div>
+        </div>
+        <div class="legend"><span><i class="lt"></i>Target</span><span><i class="la"></i>Aktual/Forecast</span></div>
+        <div id="bars"></div>
+      </div>
+    </section>
+
+    <!-- ================= Tab Nilai Bisnis ================= -->
+    <section id="paneBiz" class="hide">
+      <div class="card note"><div id="bizNote"></div><p class="muted value-definition-note">Interpretasi nilai: <b>Nilai (Rp Juta)</b> dipertahankan sebagai nilai tercatat dari sumber. Makna bisnis/akuntansinya belum dikonfirmasi; analisis tidak boleh dibaca sebagai laporan pendapatan akuntansi.</p></div>
+      <div class="kpis" id="bizKpis"></div>
+
+      <div class="card">
+        <div class="dash-head"><div><h2>Kurva kumulatif target vs nilai tercatat</h2><p class="muted sub">Akumulasi sepanjang tahun. Celah antar garis = pencapaian yang belum tercapai.</p></div></div>
+        <div id="chCurve" class="chart-wrap"></div>
+      </div>
+
+      <div class="chart-row">
+        <div class="card">
+          <div class="dash-head"><div><h2>Selisih target per segmen</h2><p class="muted sub">Perbandingan nilai tercatat terhadap target pada tiap segmen customer.</p></div></div>
+          <div id="chDiv" class="chart-wrap"></div>
+        </div>
+        <div class="card">
+          <div class="dash-head"><div><h2>Komposisi produk</h2><p class="muted sub">Porsi nilai aktual per produk.</p></div></div>
+          <div id="chDonut"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="dash-head"><div><h2>Bullet chart per segmen</h2><p class="muted sub">Pencapaian tiap segmen terhadap targetnya.</p></div></div>
+        <div id="chBullet" class="chart-wrap"></div>
+      </div>
+
+      <div class="chart-row">
+        <div class="card">
+          <div class="dash-head"><div><h2>Komposisi revenue stream per bulan</h2><p class="muted sub">Pertumbuhan nilai aktual dan pergeseran porsi antar lini.</p></div></div>
+          <div id="chStack" class="chart-wrap"></div>
+        </div>
+        <div class="card">
+          <div class="dash-head"><div><h2>Peta treemap segmen × produk</h2><p class="muted sub">Di mana nilai aktual terkonsentrasi.</p></div></div>
+          <div id="chTree" class="chart-wrap"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="dash-head"><div><h2>Komposisi nilai bisnis</h2><p class="muted sub" id="compSub"></p></div>
+          <div class="dash-ctl"><label>Lihat per <select id="bizDim"></select></label></div></div>
+        <div id="bizComp"></div>
+      </div>
+
+      <div class="card">
+        <div class="dash-head"><div><h2>Kualitas pipeline</h2><p class="muted sub">Dari mana nilai bisnis berasal: kontrak berjalan, upside, atau bisnis baru — dan apakah sudah masuk RKAP. Klik untuk memfilter.</p></div></div>
+        <div class="pipe" id="bizPipe"></div>
+      </div>
+
+      <div class="card">
+        <div class="dash-head"><div><h2>Peta prioritas</h2><p class="muted sub" id="priSub"></p></div>
+          <div class="dash-ctl"><label>Lihat per <select id="priDim"></select></label></div></div>
+        <div class="pri"><div id="priMap"></div><div id="priList"></div></div>
+      </div>
+
+      <div class="card">
+        <div class="dash-head"><div><h2>Konsentrasi customer</h2><p class="muted sub" id="parSub"></p></div>
+          <div class="dash-ctl"><label>Tampilkan <select id="parN"><option value="10">10 teratas</option><option value="20">20 teratas</option><option value="50">50 teratas</option></select></label></div></div>
+        <div class="kchips" id="parChips"></div>
+        <div id="parTbl"></div>
+      </div>
+    </section>
+
+    <!-- ================= Tab Customer Intelligence ================= -->
+    <section id="paneCustomers" class="hide">
+      <div class="card note"><strong>Definisi customer baru dipisahkan menjadi dua indikator.</strong><p class="muted">Penanda RKAP mengikuti nilai <b>RKAP 2026 = New</b>. First-seen dihitung dari bulan paling awal customer muncul pada data yang tersedia; hasil ini tidak otomatis berarti customer baru bagi perusahaan.</p></div>
+      <div class="kpis" id="customerKpis"></div>
+      <div class="card">
+        <div class="dash-head"><div><h2>Daftar customer &amp; klasifikasi</h2><p class="muted sub">Nama customer dicocokkan setelah normalisasi spasi dan huruf besar/kecil.</p></div></div>
+        <div id="customerTbl"></div>
+      </div>
+    </section>
+
+    <!-- ================= Tab Data Management & ETL ================= -->
+    <section id="paneEtl" class="hide">
+      <div class="card note"><h2>Alur ETL dan publikasi</h2><p class="muted">Unggah CSV dengan format long/terstruktur yang memiliki kolom Customer, Bulan, Tipe, dan Nilai. Kolom bisnis lainnya boleh kosong. Data sumber tidak diubah; baris yang lolos validasi ditambahkan ke sumber aplikasi.</p><p id="etlSourceMode" class="etl-mode"></p></div>
+      <div class="card etl-card">
+        <div><h3>1. Unggah data terstruktur</h3><p class="muted">Format yang direkomendasikan adalah long: satu baris per Customer–Produk–Bulan–Tipe, dengan Tipe terpisah menjadi Target, Aktual, atau Forecast. Format wide lama masih dapat diimpor, tetapi blok kedua tetap dibaca sebagai Aktual/Forecast gabungan.</p></div>
+        <label class="fld etl-upload"><span>File CSV</span><input id="etlFile" type="file" accept=".csv,text/csv"></label>
+        <div class="etl-checks"><span>✓ Pemetaan header otomatis</span><span>✓ Normalisasi nilai teks</span><span>✓ Validasi angka &amp; periode</span><span>✓ Pratinjau sebelum publikasi</span></div>
+      </div>
+      <div id="etlPreview" class="card hide">
+        <div class="dash-head"><div><h3>2. Pratinjau hasil transformasi</h3><p id="etlPreviewMeta" class="muted sub"></p></div></div>
+        <div id="etlPreviewTable"></div>
+        <label id="etlDuplicateWrap" class="etl-duplicate hide"><input id="etlDuplicateConfirm" type="checkbox"> Saya sudah meninjau kandidat duplikat dan tetap ingin mengimpor semua baris, termasuk yang cocok dengan data yang sudah ada.</label>
+        <div class="etl-actions"><span class="muted">Baris di luar 30 teratas tetap ikut diproses setelah validasi.</span><button id="etlPublish" class="btn primary" type="button" disabled>Publikasikan ke sumber data</button></div>
+      </div>
+      <div class="card etl-warning"><b>Catatan klasifikasi</b><p>ETL tidak boleh menebak apakah suatu nilai merupakan Aktual atau Forecast hanya dari bulan. Gunakan kolom <code>Tipe</code> yang eksplisit (Target, Aktual, Forecast). Jika sumber masih menggabungkan Aktual/Forecast, hasil impor akan tetap berstatus gabungan dan cutoff dinamis tidak dapat digunakan.</p></div>
+    </section>
+
+    <!-- ================= Tab Data ================= -->
+    <section id="paneData" class="hide">
+      <div class="card tcard">
+        <div class="tinfo">
+          <div id="counter" aria-live="polite">Memuat data…</div>
+          <div class="grow"></div>
+          <div class="menu-wrap">
+            <button id="colBtn" class="btn ghost sm" type="button" aria-haspopup="true" aria-expanded="false">Kolom ▾</button>
+            <div id="colMenu" class="menu hide" role="menu"></div>
+          </div>
+          <label class="psize">Baris per halaman
+            <select id="pageSize"><option>25</option><option selected>50</option><option>100</option><option>200</option></select>
+          </label>
+        </div>
+        <div class="twrap" id="twrap" tabindex="0" aria-label="Tabel data">
+          <table id="tbl">
+            <thead id="thead"></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+          <div id="empty" class="empty hide"></div>
+        </div>
+        <div class="pager">
+          <div id="pagerInfo" class="muted"></div>
+          <div class="pg">
+            <button class="btn ghost sm" id="pFirst" type="button" aria-label="Halaman pertama">«</button>
+            <button class="btn ghost sm" id="pPrev" type="button" aria-label="Halaman sebelumnya">‹</button>
+            <span class="pnum">Hal. <input id="pInput" inputmode="numeric" aria-label="Nomor halaman"> / <b id="pTotal">1</b></span>
+            <button class="btn ghost sm" id="pNext" type="button" aria-label="Halaman berikutnya">›</button>
+            <button class="btn ghost sm" id="pLast" type="button" aria-label="Halaman terakhir">»</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Tab Monitoring Tim AM (Dept Head) ================= -->
+    <section id="paneTeam" class="hide">
+      <div class="kpis" id="teamKpis"></div>
+      <div class="card">
+        <div class="dash-head">
+          <div>
+            <h2>Performa Seluruh Account Manager</h2>
+            <p class="muted sub">Klik salah satu AM untuk melakukan drill-down ke Dashboard, Nilai Bisnis, dan Data milik AM tersebut.</p>
+          </div>
+          <div class="dash-ctl">
+            <button id="teamClearBtn" class="btn ghost sm hide" type="button">Tampilkan Semua AM</button>
+          </div>
+        </div>
+        <div id="teamGrid" class="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= Tab Riwayat Audit ================= -->
+    <section id="paneAudit" class="hide">
+      <div class="card tcard">
+        <div class="tinfo">
+          <div><b>Riwayat Perubahan Data</b> <span id="auditMeta" class="muted"></span></div>
+          <div class="grow"></div>
+          <input id="auditUserFilter" class="audit-filter" type="search" placeholder="Cari pengguna…" aria-label="Cari pengguna pada audit">
+          <select id="auditActionFilter" class="audit-filter" aria-label="Filter aksi audit">
+            <option value="">Semua aksi</option><option value="CREATE">Create</option><option value="UPDATE">Update</option><option value="DELETE">Delete</option><option value="RESTORE">Restore</option><option value="IMPORT">Import</option><option value="LEGACY">Legacy</option>
+          </select>
+          <button id="auditRefreshBtn" class="btn ghost sm" type="button">Segarkan Log</button>
+        </div>
+        <div id="auditBody" class="twrap"></div>
+        <div class="tinfo audit-pager"><span id="auditPageInfo" class="muted">0 entri</span><div class="grow"></div><button id="auditPrevBtn" class="btn ghost sm" type="button" disabled>Sebelumnya</button><button id="auditNextBtn" class="btn ghost sm" type="button" disabled>Berikutnya</button></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ================= Dialog Form ================= -->
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <form id="frm" novalidate autocomplete="off">
+    <header class="dlg-h">
+      <div><h2 id="dlgTitle">Tambah Data</h2><p id="dlgSub" class="muted"></p></div>
+      <button type="button" class="x" id="dlgClose" aria-label="Tutup">×</button>
+    </header>
+    <div class="dlg-b" id="frmBody"></div>
+    <footer class="dlg-f">
+      <span id="frmErr" class="err-sum hide" role="alert"></span>
+      <span class="grow"></span>
+      <button type="button" class="btn ghost" id="frmCancel">Batal</button>
+      <button type="submit" class="btn ghost" id="frmMore" value="more">Simpan &amp; tambah lagi</button>
+      <button type="submit" class="btn primary" id="frmSave" value="save">Simpan</button>
+    </footer>
+  </form>
+</dialog>
+
+<!-- Dialog input singkat -->
+<dialog id="ask">
+  <form id="askFrm" method="dialog">
+    <header class="dlg-h"><div><h2 id="askTitle"></h2><p id="askSub" class="muted"></p></div></header>
+    <div class="dlg-b"><label class="fld"><span id="askLabel"></span><input id="askInput" required></label></div>
+    <footer class="dlg-f"><span class="grow"></span><button class="btn primary" value="ok">Lanjut</button></footer>
+  </form>
+</dialog>
+
+<dialog id="usersDlg" aria-labelledby="usersTitle">
+  <header class="dlg-h">
+    <div><h2 id="usersTitle">Kelola Pengguna</h2><p id="usersNote" class="muted"></p></div>
+    <button type="button" class="x" id="usersClose" aria-label="Tutup">×</button>
+  </header>
+  <div class="dlg-b">
+    <form id="userFrm" class="user-frm">
+      <label class="fld"><span>Nama lengkap</span><input name="name" required></label>
+      <label class="fld"><span>Peran</span><select name="role"><option value="am">Account Manager</option><option value="dept_head">Dept Head</option></select></label>
+      <label class="fld"><span>Username</span><input name="username" required autocomplete="off"></label>
+      <label class="fld"><span>Email</span><input name="email" type="email" required autocomplete="off"></label>
+      <label class="fld"><span>Password (min. 8 karakter)</span><input name="password" type="password" minlength="8" required autocomplete="new-password"></label>
+      <button class="btn primary" type="submit">Tambah pengguna</button>
+    </form>
+    <p id="userMsg" role="status"></p>
+    <ul id="userList" class="user-list"></ul>
+  </div>
+</dialog>
+<div id="toasts" aria-live="polite"></div>
+<script src="normalize.js"></script>
+<script src="app.js"></script>
+<script src="users.js"></script>
+</body>
+</html>
