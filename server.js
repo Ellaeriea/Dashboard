@@ -687,8 +687,13 @@ const app = express();
 app.set('trust proxy', 1);
 let ready;
 app.use('/api', (req, res, next) => {
-  if (ON_VERCEL && !USE_DB) return res.status(500).json({ error: 'Deployment Vercel wajib menggunakan Supabase. Isi SUPABASE_URL dan pastikan DATA_SOURCE bukan local.' });
-  if (!DEMO && (!E.SESSION_SECRET || !E.USERS_JSON || (USE_DB && !(E.SUPABASE_SECRET_KEY || E.SUPABASE_SERVICE_ROLE_KEY)))) return res.status(500).json({ error: 'Konfigurasi belum lengkap: isi SUPABASE_SECRET_KEY (jika pakai Supabase), SESSION_SECRET, dan USERS_JSON di Environment Variables.' });
+  if (ON_VERCEL && !USE_DB && !USE_SHEETS) return res.status(500).json({ error: 'Deployment Vercel wajib menggunakan Supabase atau Google Sheets. Isi SUPABASE_URL atau SPREADSHEET_ID.' });
+  const missing = [];
+  if (!E.SESSION_SECRET) missing.push('SESSION_SECRET');
+  if (!E.USERS_JSON) missing.push('USERS_JSON');
+  if (USE_DB && !(E.SUPABASE_SECRET_KEY || E.SUPABASE_SERVICE_ROLE_KEY)) missing.push('SUPABASE_SECRET_KEY');
+  if (ON_VERCEL && USE_SHEETS && !E.GOOGLE_SERVICE_ACCOUNT_JSON) missing.push('GOOGLE_SERVICE_ACCOUNT_JSON');
+  if (!DEMO && missing.length) return res.status(500).json({ error: `Konfigurasi belum lengkap: isi ${missing.join(', ')} di Environment Variables.` });
   ready = ready || ensureAux();
   ready.then(() => syncUsers()).then(() => next()).catch(e => { ready = null; console.error(e); res.status(500).json({ error: 'Gagal menghubungkan sumber data. Periksa Environment Variables dan sumber data.' }); });
 });
